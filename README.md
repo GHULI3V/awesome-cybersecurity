@@ -111,6 +111,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Certified Ethical Hacker (CEH)](https://www.eccouncil.org/programs/certified-ethical-hacker-ceh/) – Penetration testing certification.
 - [Certified Information Systems Security Professional (CISSP)](https://www.isc2.org/Certifications/CISSP) – Advanced security management certification.
 - [GIAC Certifications](https://www.giac.org/) – Certifications for cybersecurity professionals from SANS.
+- [Certified Application Security Specialist (CASS)](https://appsec.training/certification) – Hands-on application security certification with an 8-hour practical exam.
 
 ## Communities & Conferences
 
